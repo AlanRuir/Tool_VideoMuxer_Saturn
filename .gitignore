@@ -1,0 +1,85 @@
+# ==================== 构建产物 ====================
+# CMake 构建目录
+build/
+cmake_build/
+out/
+
+# CMake 生成的临时文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# 可执行文件和库
+bin/
+lib/
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# 其他构建工具
+*.ninja*
+.ninja_deps
+.ninja_log
+
+# ==================== IDE / 编辑器 ====================
+# CLion / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.opensdf
+*.sdf
+
+# Vim / Emacs
+*~
+.*.swp
+.*.swo
+
+# ==================== 第三方库临时文件 ====================
+third_party/**/build/
+third_party/**/out/
+third_party/**/bazel-*
+third_party/**/.cache/
+
+# ==================== Python 相关（web/signaling_server.py） ====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+
+# ==================== 系统/临时文件 ====================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+
+# ==================== 其他常见 ====================
+# 调试/测试输出
+output.264
+output.yuv
+test.*
+
+# 如果你不想提交 web 目录下的 node_modules
+web/node_modules/
+web/dist/
+web/build/
+
+# 敏感配置文件
+config.yaml
+*.secret
+*.key
